@@ -12,10 +12,10 @@ When the target session ends, or Bash Pass itself is closed, all non-detached pr
 #### Security Notice
 Bash Pass is basically a backdoor to your system sessions. The only real security measure Bash Pass has is the requirement of root access to run, *but that is more of a necessity for functionality than a security measure*. The program is insecure by design. That means YOU are the security measure. Do not let strangers use this app on your system. Don't be a dunce in general. 
 
-## Index
+## Indices
 
-### [Requirements & Installation](wiki/Installing)
-
-### [Using Bash Pass](wiki/Usage)
-
-### [Notices](wiki/Notice)
+| Section | Explanation |
+| --- | --- |
+| [Requirements & Installation](wiki/Installing) | How to make Bash Pass work on your system. |
+| [Using Bash Pass](wiki/Usage) | How to use Bash Pass. |
+| [Notices](wiki/Notice) | Legal and Disclaimer |
