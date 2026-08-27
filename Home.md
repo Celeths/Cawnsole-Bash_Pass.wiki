@@ -14,7 +14,10 @@ Bash Pass is basically a backdoor to your system sessions. The only real securit
 
 ## Index
 
-### [Requirements](/Requirements)
+### [Requirements](Celeths/Cawnsole-Bash_Pass/wiki/Requirements)
+### [Requirements](/Cawnsole-Bash_Pass/wiki/Requirements)
+### [Requirements](/wiki/Requirements)
+### [Requirements](wiki/Requirements)
 
 ### Installation
 
