@@ -14,7 +14,7 @@ Bash Pass is basically a backdoor to your system sessions. The only real securit
 
 ## Index
 
-### Requirements
+### [Requirements](/Requirements)
 
 ### Installation
 
