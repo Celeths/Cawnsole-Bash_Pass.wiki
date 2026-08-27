@@ -14,8 +14,8 @@ Bash Pass is basically a backdoor to your system sessions. The only real securit
 
 ## Index
 
-### [Requirements & Installation](wiki/install)
+### [Requirements & Installation](wiki/Installing)
 
-### [Using Bash Pass](wiki/Use)
+### [Using Bash Pass](wiki/Usage)
 
-### [Notices](wiki/notice)
+### [Notices](wiki/Notice)
